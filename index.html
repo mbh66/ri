@@ -91,6 +91,27 @@
 
   footer { background: var(--ink); color: #d9d0c0; font-size: 15px; padding: 40px 0; }
   footer a { color: #f0c98b; }
+
+    /* FAQ */
+  .faq { margin-top: 28px; border-top: 1px solid var(--line); }
+  .faq details { border-bottom: 1px solid var(--line); }
+  .faq summary {
+    list-style: none; cursor: pointer; position: relative;
+    padding: 20px 48px 20px 0;
+    font-family: var(--serif); font-weight: 600; font-size: 21px; line-height: 1.3;
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after {
+    content: "+"; position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
+    font-family: var(--sans); font-weight: 400; font-size: 28px; color: var(--ochre);
+  }
+  .faq details[open] summary::after { content: "\2212"; }
+  .faq summary:hover { color: var(--fynbos); }
+  .faq summary:focus-visible { outline: 2px solid var(--river); outline-offset: 4px; }
+  .faq .answer { padding: 0 0 20px; }
+  .faq .answer ul { margin: 0 0 16px; padding-left: 22px; }
+  .faq .answer li { margin-bottom: 6px; }
+  .faq-credit { font-size: 15px; color: var(--soft); margin-top: 24px; }
 </style>
 </head>
 <body>
@@ -232,6 +253,105 @@
   </div>
 </section>
 
+<section id="questions" class="alt">
+  <div class="wrap narrow">
+    <h2>FAQs</h2>
+    <p class="muted">You have questions, we have answers.</p>
+
+    <div class="faq">
+
+      <details>
+        <summary>Why is it called the Restoration Institute?</summary>
+        <div class="answer">
+          <p>The United Nations has named 2021 to 2030 the UN Decade on Ecosystem Restoration, led by its environment and food agencies. It asks people everywhere to protect and revive damaged land, rivers and wetlands. In 2022 the UN Environment Assembly agreed on a definition of nature-based solutions: actions that protect, conserve, restore, and steward nature, in ways that help people as well as the land.</p>
+          <p>Restoration is the part of that work the valley needs most. Invasive trees take water from the rivers, soils have lost their life, and wetlands have dried out. The Institute would teach anyone concerned about Nature how to restore her back to vitality, and it would do that work as it teaches.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>What exactly would be restored?</summary>
+        <div class="answer">
+          <p>The land and water come first: river banks, wetlands, mountain slopes and the soil across the valley, whether it's farmed or not. Degraded soil can't hold rainfall, so restoring the land also restores water.</p>
+          <p>The idea goes further than that. Restoration here would also mean restoring the valley's skills and confidence, and a local economy that has been weak for a long time. The land, the people and the economy would recover together to become a vibrant place to live, as it was in the 1800s.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Why do learners live at the Institute, even if their homes are in the valley?</summary>
+        <div class="answer">
+          <p>Because the place itself is the teacher. A river, a fire season or a cleared slope changes slowly, and you only understand it by watching it over weeks and months, in every kind of weather. Researchers and academics call this <em>observational acuity</em>: the ability to notice small signs in the land, built up by being there again and again. A learner who goes home each afternoon misses the early mornings, the floods and the slow return of plants.</p>
+          <p>Living together matters as much. Learners from the valley would bring their knowledge of the place and its people. Learners from elsewhere would bring other places and other ways of seeing. Sharing meals, work and evenings is how each learns from the other.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>What is <em>Vorming</em>, and why is it the foundation of all learning at the Institute?</summary>
+        <div class="answer">
+          <p><em>Vorming</em> is the Afrikaans word for formation. It means learning that shapes the whole person, so that they grow into someone who takes responsibility for their family, their neighbours, their valley and the living world.</p>
+          <p>Healing the land starts with healing ourselves. The South African author of <em>The Mindful Earth</em>, David Rosenberg, calls this <em>Dual Conversion</em>: the inner work of the person and the outer work on the land, done together. At the Institute, a learner would leave with a qualification. Through <em>Vorming</em>, they would also leave as someone who can look after a place, and knows why it matters.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Is this a farming school or a conservation school?</summary>
+        <div class="answer">
+          <p>It would be both. The main track would train people to restore nature: rangers, nursery workers and catchment workers. A second track would serve the commercial farms around the valley and further afield, with a focus on farming that builds soil and saves water. Rosenberg describes this as agroecology: farming that works with natural processes, cuts the cost of bought-in inputs and creates more jobs per hectare.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How would the Institute help rebuild the valley's economy?</summary>
+        <div class="answer">
+          <p>The school would be the first building block. From it, the idea is that money and skills would start to circulate in the valley:</p>
+          <ul>
+            <li>Learners would do paid restoration work on real sites, so the learning itself would bring money into the valley.</li>
+            <li>The Institute would buy its food from valley farms and gardens, and use local builders, cooks and suppliers.</li>
+            <li>Visitors and international learners would bring income that stays in the valley.</li>
+            <li>Graduates could start their own businesses: nurseries, clearing teams, guiding, small farms and repair work.</li>
+            <li>The valley's restored rivers and slopes could attract payment for the work nature does, such as clean water and stored carbon.</li>
+          </ul>
+          <p>Rosenberg writes about trade built on trust and fairness, where local markets and short supply chains keep money and decisions close to home. That is the kind of economy the Institute would aim to support.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Who would pay for it?</summary>
+        <div class="answer">
+          <p>Each family would contribute what it can. Valley learners would pay little or nothing. International learners would pay more, and their fees would cover most of the running costs. The fees have not yet been worked out.</p>
+          <p>Fees alone wouldn't build the Institute. The land, buildings and first years of teaching would need money raised before any learner arrives.</p>
+          <p>Bonnievale, about 100 km away, shows how one rural community did this. In 2016, residents set up a trust to raise money for a new high school. Local families gave the land, local businesses and farmers contributed, and the Western Cape Education Department agreed to pay part of the building costs. Jakes Gerwel Technical School opened in January 2018, about eighteen months after the trust was formed. The trust holds half the seats on the school's governing body. In 2020, a grant from an international foundation helped it start Bonnievale 418, which follows its school leavers into study and work.</p>
+          <p>We can learn several lessons from Bonnievale:</p>
+          <ul>
+      <li>The town led the work itself and didn't wait for government to come to its rescue.</li>
+      <li>The money came from many sources: residents, local businesses, farmers, foundations and the provincial government.</li>
+      <li>A legal body, the trust, was established by the community and held the funds that were raised safely.</li>
+      <li>Government paid its share only once the community had shown it was serious.</li>
+      <li>The school came first. The work of helping young people into jobs followed.</li>
+    </ul>
+          <p>The valley would need to do the same. Before any money is raised, the community would have to come together and agree a fundraising strategy:</p>
+        <ul>
+      <li>Who would hold the money, and how they would answer to the valley</li>
+      <li>What to ask government for, and what to ask businesses, farmers, foundations and international partners for.</li>
+      <li>How much would be needed to build, and how much each year to run.</li>
+      <li>How fees from international learners would keep places open for valley families.</li>
+    </ul>
+          <p>That conversation would start at the Ward 2 Development Forum. Bonnievale's team has offered to run a workshop in the valley to share what they learnt.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Is this really happening?</summary>
+        <div class="answer">
+          <p>Not yet. The Restoration Institute is an idea the Ward 2 Development Forum is exploring. It hasn't yet been agreed or funded, and no site has been chosen. Your views will help decide whether it goes ahead, and what it becomes.</p>
+        </div>
+      </details>
+
+    </div>
+
+    <p class="faq-credit">Some of these ideas draw on <em>The Mindful Earth: The Mindset Shift for Regeneration</em> by Alan Rosenberg (Lindros, 2026).</p>
+  </div>
+</section>
+  
 <section class="alt">
   <div class="wrap narrow">
     <h2>Where things stand</h2>
