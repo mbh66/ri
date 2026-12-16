@@ -115,7 +115,23 @@
   .faq .answer { padding: 0 0 20px; }
   .faq .answer ul { margin: 0 0 16px; padding-left: 22px; }
   .faq .answer li { margin-bottom: 6px; }
-  .faq-credit { font-size: 15px; color: var(--soft); margin-top: 24px; }
+  .faq-credit { font-size: 15px; color: var(--soft); margin-top: 24px; 
+  }
+  /* FAQ table */
+.faq .table-wrap { overflow-x: auto; margin: 0 0 16px; }
+.faq table { width: 100%; border-collapse: collapse; background: #fffdf8; border: 1px solid var(--line); font-size: 16px; line-height: 1.45; }
+.faq caption { text-align: left; font-size: 15px; color: var(--soft); padding-bottom: 8px; }
+.faq th, .faq td { padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.faq thead th { background: var(--fynbos); color: #fff; font-weight: 600; }
+.faq tbody th { font-weight: 600; }
+.faq th.num, .faq td.num { text-align: right; white-space: nowrap; }
+.faq td small { display: block; font-size: 14px; color: var(--soft); }
+.faq tfoot th, .faq tfoot td { background: var(--sand); font-weight: 600; border-bottom: 0; }
+@media (max-width: 560px) {
+  .faq table { font-size: 14px; }
+  .faq th, .faq td { padding: 10px 8px; }
+  .faq thead th.num { white-space: normal; }
+}
 </style>
 </head>
 <body>
@@ -133,14 +149,14 @@
     <p class="kicker">Valley of Grace &middot; Genadendal and Greyton, WC, South Africa</p>
     <h1>The Western Cape Restoration Institute</h1>
     <p class="af">Die Wes-Kaapse Herstelinstituut</p>
-    <p class="lede">Imagine if young people in our valley could be <i>formed</i> — in skills, character and purpose — and leave with highly sought-after qualifications...</p>
+    <p class="lede">Imagine if young people in our valley could be <i>formed</i>, in character as well as skill, and leave with a recognised qualification.</p>
   </div>
 </header>
 
 <div class="banner">
   <div class="wrap narrow">
     <h2>The big idea</h2>
-    <h3>A nature-based residential learning campus for 600 local and international learners, located in the hills between Genadendal and Greyton, Western Cape, South Africa.</h3>
+    <h3>A nature-based residential learning campus in the Valley of Grace, Western Cape, for 600 local and international learners.</h3>
   </div>
 </div>
 
@@ -150,22 +166,22 @@
     <ul>
       <li><strong>Nature's rivers, wetlands and mountain slopes all over the world need looking after</strong> by people passionate about caring for our planet. Very few schools teach the necessary skills.</li>
       <li><strong>Our land is losing its water.</strong> After heavy rains, water simply runs into the ocean, taking our soils. Invasive trees crowd the mountain slopes and river banks, and they drink water that would otherwise quench the valley.</li>
-      <li><strong>Study after school means leaving.</strong> The nearest college farming courses are more than 50kms away. Diplomas in nature conservation are in Cape Town or George. Few families can pay for three years of travel and a place to live while studying.</li>
+      <li><strong>Study after school means leaving.</strong> The nearest college farming courses are more than 50kms away. Classroom diplomas in nature conservation are in Cape Town or George. UNISA and the Southern African Wildlife College teach much of their courses online, at more than R300,000 over three years. Few families can afford that, or three years of accommodation in another town.</li>
       <li><strong>The jobs on offer are short and low-paid.</strong> Clearing and public works contracts paid R17 an hour in 2026, about half the national minimum wage, and they come to an end after a few weeks. Farm work at entry level is mostly seasonal. Better-paid positions require a diploma that few in our valley have.</li>
     </ul>
   </div>
-    <div class="wrap narrow" style="margin-top:96px">
+    <div class="wrap narrow" style="margin-top:84px">
     <h2>The opportunity</h2>
     <p>Teams in our valley already clear invasive trees, and a nursery in Genadendal grows indigenous seedlings. Commercial farms surrounding the valley need agricultural skills.</p>
     <p>The Restoration Institute would be a learning campus in the valley, linked to a proposed nature-based high school. Young people, and adults already at work, could earn certificates in ranger work, plant nurseries and farming. Diploma students from partner colleges and universities could do their year of work here.</p>
-    <p class="muted">The <a href="https://df.valleyofgrace.co.za">Ward 2 Development Forum</a> is exploring this idea in partnership with <a href="https://bonnievale418.co.za">Bonnievale 418</a> and <a href="https://jgt.co.za">Jakes Gerwel Tegnies</a>. Nothing has been agreed yet, and none of the colleges, employers or government departments involved have been formally asked. This website is for discussion purposes.</p>
+    <p class="muted">The <a href="https://df.valleyofgrace.co.za">Ward 2 Development Forum</a> is exploring this idea, and learning from <a href="https://bonnievale418.co.za">Bonnievale 418</a> and <a href="https://jgt.co.za">Jakes Gerwel Tegnies</a>. Nothing has been agreed yet. Early conversations have begun, but no college, employer or government department has been formally asked to take part. This website is to get the discussion started.</p>
   </div>
 </section>
 
 <section id="today">
   <div class="wrap">
     <h2>Our valley today</h2>
-    <p class="narrow">The Institute provides live-in, place-based learning: in the catchment area, at the river, on the commons, and at the indigenous nursery.</p>
+    <p class="narrow">The Institute would offer live-in learning across the valley: in the catchment area, at the river, on the commons, at the indigenous nursery, and among the community.</p>
     <div class="grid g3" style="margin-top:28px">
       <figure>
         <div class="ph tall"><img src="img/valley-stream.jpg" alt="A clear mountain stream over pale rocks, with green slopes and mountains beyond" loading="lazy"><span class="tag real">Real Photo</span></div>
@@ -181,7 +197,7 @@
       </figure>
       <figure>
         <div class="ph tall"><img src="img/valley-genadendal.jpg" alt="Aerial view of Genadendal's church and old buildings beneath a mountain" loading="lazy"><span class="tag real">Real Photo</span></div>
-        <figcaption>Genadendal, founded in 1738 as a mission station and home to South Africa's first teacher's training college, opened in 1838.</figcaption>
+        <figcaption>Genadendal, founded in 1738 as a mission station and home to South Africa's first teachers' training college, opened in 1838.</figcaption>
       </figure>
       <figure>
         <div class="ph tall"><img src="img/valley-greyton.jpg" alt="Greyton seen from above, with green hills and light breaking through clouds" loading="lazy"><span class="tag real">Real Photo</span></div>
@@ -198,7 +214,7 @@
 <section id="future">
   <div class="wrap">
     <h2>Imagine it</h2>
-    <p class="narrow">These pictures AI-generated. They're only here to help you picture what the learning campus might look like. There is no real design, site or plan yet. If the idea goes ahead, valley residents would decide what gets built and where.</p>
+    <p class="narrow">These pictures are AI-generated. They're only here to help you picture what the learning campus might look like. There is no real design, site or plan yet. If the idea goes ahead, valley residents would decide what gets built and where.</p>
     <div class="grid g2" style="margin-top:28px">
       <figure>
         <div class="ph"><img src="img/ai-terraces.jpg" alt="AI-generated picture of terraced buildings with grass roofs facing a mountain at sunset" loading="lazy"><span class="tag">AI-generated image</span></div>
@@ -232,7 +248,7 @@
 <section id="nbs">
   <div class="wrap">
     <h2>Nature-based learning for young and old</h2>
-    <p class="narrow">The campus would be home to two places of learning. The first would be a high school recognised by the Western Cape Education Department as a School of Specialisation in Nature-based Learning. The second would offer study after school, with two tracks, Nature and Farming, each leading to certificates and diplomas.</p>
+    <p class="narrow">The campus would be home to two places of learning. The first would be a high school that applies to become a School of Specialisation in Nature-based Learning, once the province publishes its rules. The second would offer study after school, with two tracks, Nature and Farming, each leading to certificates and diplomas.</p>
     <div class="grid g3" style="margin-top:12px">
       <div class="card">
         <div class="num">Nature Restoration</div>
@@ -250,7 +266,7 @@
         <p>The farm track would teach agroecology: farming that works with nature to build soil, save water and cut the cost of bought-in inputs. It is for learners who want to work on, and later manage, farms and food production in a changing climate.</p>
       </div>
     </div>
-    <p class="muted" style="margin-top:24px">At the heart of the institute is <i>Vorming</i> — the whole-person formation of young people: skills, character, confidence and vocation — alongside the practical work of restoring nature.</p>
+    <p class="muted" style="margin-top:24px"><i>Vorming</i>, the formation of the whole person, would be at the heart of the Institute. Learners would build character and confidence through the practical work of restoring nature.</p>
     <p class="muted">The aim is a diploma: a <b>Diploma in Nature Conservation</b> for the nature track, or a <b>Diploma in Agriculture</b> for the farm track. Diplomas would be awarded by partner colleges and universities. The farm track would teach the agroecology approach throughout, and learners would earn the recognised Diploma in Agriculture.</p>
   </div>
 </section>
@@ -261,7 +277,7 @@
     <p>Learners at the Restoration Institute would live here while they study. That would include young people from Genadendal and Greyton as well as those who come from further away.</p>    
     <p>Living in the valley is part of the learning. You can't learn about a river system in a classroom. You learn it by walking it at first light, watching it rise after rain, and seeing what has changed when you come back a week later. Fire, water, plants and soil all work according to their own schedule. A learner who lives here sees the whole of that time: the seasons, the weather, and the slow recovery of a cleared landscape.</p>    
     <p>Living together matters too. Learners from the valley and from outside would share meals, work and evenings. Valley learners would bring their knowledge of the place and its people. Visitors would bring other places and other ways of seeing. Each would learn from the other.</p>    
-    <p>The Institute would be paid for by sharing. Each family would contribute what it can towards running costs. For many valley families that would mean paying little or nothing. Learners who come from other countries would pay the full cost of their place, and more, so that a young person from the valley is never turned away because of money.</p>    
+    <p>The Institute would be paid for by sharing. Each family would contribute what it can towards running costs. For many valley families that would mean paying little or nothing. Learners from other countries would pay the full cost of their place, plus a little more. The aim is that no young person from the valley is turned away because of money.</p>    
   </div>
 </section>
 
@@ -271,7 +287,7 @@
     <p>Learners leave school at different stages and ages. Each would have a way up the pathway.</p>
     <ol class="ladder">
       <li><span class="step">Grade 8 to 12.</span> Farming, plants, soil, and fynbos at the proposed nature-based high school, and at the nursery.</li>
-      <li><span class="step">A first certificate.</span> Ranger, nursery or farming, earned in the valley while working with the teams, the nursery and the farms.</li>
+      <li><span class="step">A first certificate.</span> Ranger or nursery work, earned in the valley alongside existing teams. We're still looking for the most appropriate farming certificate.</li>
       <li><span class="step">A diploma.</span> Three years, one of them at work, with a partner college or university. The work year could be done in the valley.</li>
       <li><span class="step">Work.</span> Field ranger, then officer. Farm worker, then supervisor, then manager.</li>
     </ol>
@@ -298,7 +314,7 @@
         <summary>What exactly would be restored?</summary>
         <div class="answer">
           <p>The land and water come first: river banks, wetlands, mountain slopes and the soil across the valley, whether it's farmed or not. Degraded soil can't hold rainfall, so restoring the land also restores water.</p>
-          <p>The idea goes further than that. Restoration here would also mean restoring the valley's skills and confidence, and a local economy that has been weak for a long time. The land, the people and the economy would recover together to become a vibrant place to live, as it was in the 1800s.</p>
+          <p>The idea goes further than that. Restoration here would also mean restoring the valley's skills and confidence, and a local economy that has been weak for a long time. The land, the people and the economy would recover together.</p>
         </div>
       </details>
 
@@ -335,9 +351,9 @@
       <details>
         <summary>How would the Institute help rebuild the valley's economy?</summary>
         <div class="answer">
-          <p>The school would be the first building block. From it, the idea is that money and skills would start to circulate in the valley:</p>
+          <p>The school would be the first building block of a revived economy. From it, the idea is that money and skills would start to circulate in the valley:</p>
           <ul>
-            <li>Learners would do paid restoration work on real sites, so the learning itself would bring money into the valley.</li>
+            <li>Adult learners would do paid restoration work on real sites, so the learning itself would bring money into the valley.</li>
             <li>The Institute would buy its food from valley farms and gardens, and use local builders, cooks and suppliers.</li>
             <li>Visitors and international learners would bring income that stays in the valley.</li>
             <li>Graduates could start their own businesses: nurseries, clearing teams, guiding, small farms and repair work.</li>
@@ -348,29 +364,72 @@
       </details>
 
       <details>
-        <summary>Who would pay for it?</summary>
+        <summary>Who would pay to build it?</summary>
         <div class="answer">
-          <p>Each family would contribute what it can. Valley learners would pay little or nothing. International learners would pay more, and their fees would cover most of the running costs. The fees have not yet been worked out.</p>
-          <p>Fees alone wouldn't build the Institute. The land, buildings and first years of teaching would need money raised before any learner arrives.</p>
-          <p>Bonnievale, about 100 km away, shows how one rural community did this. In 2016, residents set up a trust to raise money for a new high school. Local families gave the land, local businesses and farmers contributed, and the Western Cape Education Department agreed to pay part of the building costs. Jakes Gerwel Technical School opened in January 2018, about eighteen months after the trust was formed. The trust holds half the seats on the school's governing body. In 2020, a grant from an international foundation helped it start Bonnievale 418, which follows its school leavers into study and work.</p>
-          <p>We can learn several lessons from Bonnievale:</p>
-          <ul>
-      <li>The town led the work itself and didn't wait for government to come to its rescue.</li>
-      <li>The money came from many sources: residents, local businesses, farmers, foundations and the provincial government.</li>
-      <li>A legal body, the trust, was established by the community and held the funds that were raised safely.</li>
-      <li>Government paid its share only once the community had shown it was serious.</li>
-      <li>The school came first. The work of helping young people into jobs followed.</li>
-    </ul>
-          <p>The valley would need to do the same. Before any money is raised, the community would have to come together and agree a fundraising strategy:</p>
-        <ul>
-      <li>Who would hold the money, and how they would answer to the valley</li>
-      <li>What to ask government for, and what to ask businesses, farmers, foundations and international partners for.</li>
-      <li>How much would be needed to build, and how much each year to run.</li>
-      <li>How fees from international learners would keep places open for valley families.</li>
-    </ul>
-          <p>That conversation would start at the Ward 2 Development Forum. Bonnievale's team has offered to run a workshop in the valley to share what they learnt.</p>
+          <p>Fees alone cannot cover the building costs. Money for land, buildings and the first years of teaching would have to be raised before the first learners arrive.</p>
+          <p>Bonnievale, about 120 km away, shows how one town did this. In 2016, residents set up a trust to raise money for a new high school. Local people gave the land. The Western Cape Education Department agreed to pay 40% of the building costs and the town raised the rest. Jakes Gerwel Technical School opened in January 2018.</p>
+          <p>The valley would need its own agreement first. Who would hold the money? How would they answer to the valley? That conversation would start at the Ward 2 Development Forum. Bonnievale's team has offered to run a workshop in the valley to share what they learnt.</p>
         </div>
       </details>
+
+      <details>
+  <summary>How would the running costs be covered?</summary>
+  <div class="answer">
+    <p>Mostly by fees from international learners. Running costs are what it takes to keep the campus going each year: teachers, food, electricity, upkeep. Each family would contribute what they can, and learners from other countries would pay more than their own place costs. The extra would keep places open for valley learners.</p>
+
+    <div class="table-wrap" role="region" aria-label="Example split of learners and fees" tabindex="0">
+      <table>
+        <caption>One way it could work, with 600 learners. This is an example only.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Where learners come from</th>
+            <th scope="col" class="num">Share of learners</th>
+            <th scope="col">What they'd pay, on average</th>
+            <th scope="col" class="num">Share of all fees</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">The valley</th>
+            <td class="num">30% <small>180 learners</small></td>
+            <td>A tenth of the cost. Many would pay nothing.</td>
+            <td class="num">3%</td>
+          </tr>
+          <tr>
+            <th scope="row">Rest of the Western Cape</th>
+            <td class="num">15% <small>90 learners</small></td>
+            <td>Four-fifths of the cost</td>
+            <td class="num">12%</td>
+          </tr>
+          <tr>
+            <th scope="row">Rest of South Africa</th>
+            <td class="num">15% <small>90 learners</small></td>
+            <td>The full cost</td>
+            <td class="num">15%</td>
+          </tr>
+          <tr>
+            <th scope="row">Other countries</th>
+            <td class="num">40% <small>240 learners</small></td>
+            <td>One and three-quarter times the cost</td>
+            <td class="num">70%</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th scope="row">Total</th>
+            <td class="num">100% <small>600 learners</small></td>
+            <td></td>
+            <td class="num">100%</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <p>Nothing has been costed, and no one has agreed to these numbers.</p>
+    <p>It also depends on international families choosing to come. If too few did, there'd be a gap, so the Institute would need bursaries and a reserve fund before it offered free places. Grants could help too, such as those that pay for training at work.</p>
+    <p>Money for land and buildings would have to be raised separately.</p>
+  </div>
+</details>
 
       <details>
         <summary>Is this really happening?</summary>
@@ -387,7 +446,7 @@
   
 <section id="now">
   <div class="wrap narrow">
-    <h2>Where we're at</h2>
+    <h2>How far have we got?</h2>
     <ul class="status">
       <li>This is an idea proposed by the Ward 2 Development Forum. The next step is getting agreement from all the stakeholders in the valley.</li>
       <li>No college, university, employer or government department has been formally asked to participate yet, although discussions have commenced.</li>
@@ -396,9 +455,24 @@
       <li>The fees, and how much international learners would need to pay to cover the valley's places, have not yet been worked out.</li>
     </ul>
     <h3 style="margin-top:36px">Have your say</h3>
-    <p>Would your child want to learn this way? Would you? What should the valley ask before anything is built? Bring your questions and ideas to the next Development Forum meeting, or read the research behind the idea.</p>
-    <a class="cta" href="https://df.valleyofgrace.co.za/concepts/sos-nature-based-learning">Read the school idea</a>
-    <a class="cta ghost" href="https://df.valleyofgrace.co.za/concepts/nbs-curriculum/">See the curriculum research</a>
+    <p><strong>Come to the talk: What Comes After School?</strong></p>
+    <p>Tuesday 26 January 2027, 18:00 to 19:30<br />
+       Schiefer Hall, Genadendal<br />
+       In Afrikaans and English. Parents, learners, teachers and employers are all welcome.</p>
+    <p>Bonnievale 418 will tell how their town took responsibility for what happens to its children after school.</p>
+    <p><strong>Can't make it? Send us your answers.</strong></p>
+    <ol>
+      <li>Does your child want to work in nature, on a farm or with indigenous plants after school?</li>
+      <li>Would your child go away to study for three years?</li>
+      <li>In which language does your child learn best?</li>
+      <li>If you live outside the valley, would you send your child here? What would you need to know first?</li>
+    </ol>
+    <p>Email hello@michaelhaupt.com or WhatsApp 061 097 2345. Write in English or Afrikaans. Voice notes are welcome.</p>
+    <a class="cta" href="https://df.valleyofgrace.co.za/concepts/sos-nature-based-learning">The School Idea</a>
+    <a class="cta ghost" href="https://df.valleyofgrace.co.za/concepts/nbs-curriculum/after-school">About Nature-based Learning</a>
+    <a class="cta" href="https://df.valleyofgrace.co.za/concepts/nbs-curriculum/">The Curriculum Research</a>
+    <a class="cta ghost" https://df.valleyofgrace.co.za/case-studies/bonnievale-418">How Bonnivale Did It</a>
+
   </div>
 </section>
 
