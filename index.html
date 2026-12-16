@@ -25,11 +25,12 @@
     --ochre: #b5652b;
     --river: #2f5d6b;
     --line: #d8ccb6;
+    --notice-h: 41px; /* kept exact by the script at the foot of the page */
     --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
     --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; scroll-padding-top: calc(var(--notice-h) + 55px); }
   body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 18px; line-height: 1.6; }
   img { display: block; max-width: 100%; }
   a { color: var(--river); }
@@ -39,6 +40,28 @@
   .notice { position: sticky; top: 0; z-index: 10; background: var(--ink); color: #f7f2e8; font-size: 15px; line-height: 1.4; }
   .notice .wrap { padding-top: 10px; padding-bottom: 10px; display: flex; gap: 12px; align-items: center; justify-content: center; text-align: center; flex-wrap: wrap; }
   .notice strong { color: #f0c98b; }
+  .notice a { display: none; color: #f0c98b; font-weight: 600; white-space: nowrap; }
+
+  /* Menu: stays under the notice bar on computers, scrolls away on phones */
+  .menu { position: sticky; top: var(--notice-h); z-index: 9; background: #fffdf8; border-bottom: 1px solid var(--line); }
+  .menu ul { list-style: none; margin: 0 auto; max-width: 1100px; padding: 8px 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+  .menu a { display: block; padding: 8px 12px; font-size: 16px; line-height: 1.4; font-weight: 600; color: var(--ink); text-decoration: none; border-radius: 4px; }
+  .menu a:hover { color: var(--fynbos); text-decoration: underline; text-underline-offset: 4px; }
+  .menu a:focus-visible { outline: 2px solid var(--river); outline-offset: 2px; }
+  .menu .say { margin-left: auto; }
+  .menu .say a { background: var(--fynbos); color: #fff; padding: 8px 16px; }
+  .menu .say a:hover { color: #fff; }
+  @media (max-width: 860px) {
+    html { scroll-padding-top: var(--notice-h); }
+    .notice { font-size: 14px; }
+    .notice .wrap { padding: 8px 16px; }
+    .notice a { display: inline; }
+    .menu { position: static; }
+    .menu ul { justify-content: center; }
+    .menu a { padding: 11px 12px; }
+    .menu .say { margin-left: 0; }
+    .menu .say a { padding: 11px 16px; }
+  }
 
   .hero { position: relative; min-height: 88vh; display: flex; align-items: flex-end; color: #fff; overflow: hidden; }
   .hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
@@ -138,7 +161,7 @@
 
 <div class="notice" role="note">
   <div class="wrap">
-    <span><strong>Presenting an idea currently being explored.</strong> Nothing has been agreed, funded or built. The campus pictures on this page are AI-generated.</span>
+    <span><strong>Presenting an idea currently being explored.</strong> Nothing has been agreed, funded or built. The campus pictures on this page are AI-generated. <a href="#have-your-say">Have your say</a></span>
   </div>
 </div>
 
@@ -153,7 +176,18 @@
   </div>
 </header>
 
-<div class="banner">
+<nav class="menu" aria-label="On this page">
+  <ul>
+    <li><a href="#big-idea">The idea</a></li>
+    <li><a href="#nbs">Learning</a></li>
+    <li><a href="#living">Living here</a></li>
+    <li><a href="#now">Progress</a></li>
+    <li><a href="#questions">Questions</a></li>
+    <li class="say"><a href="#have-your-say">Have your say</a></li>
+  </ul>
+</nav>
+
+<div class="banner" id="big-idea">
   <div class="wrap narrow">
     <h2>The big idea</h2>
     <h3>A nature-based residential learning campus in the Valley of Grace, Western Cape, for 600 local and international learners.</h3>
@@ -271,16 +305,6 @@
   </div>
 </section>
   
-<section id="living">
-  <div class="wrap">
-    <h2>Living and learning</h2>
-    <p>Learners at the Restoration Institute would live here while they study. That would include young people from Genadendal and Greyton as well as those who come from further away.</p>    
-    <p>Living in the valley is part of the learning. You can't learn about a river system in a classroom. You learn it by walking it at first light, watching it rise after rain, and seeing what has changed when you come back a week later. Fire, water, plants and soil all work according to their own schedule. A learner who lives here sees the whole of that time: the seasons, the weather, and the slow recovery of a cleared landscape.</p>    
-    <p>Living together matters too. Learners from the valley and from outside would share meals, work and evenings. Valley learners would bring their knowledge of the place and its people. Visitors would bring other places and other ways of seeing. Each would learn from the other.</p>    
-    <p>The Institute would be paid for by sharing. Each family would contribute what it can towards running costs. For many valley families that would mean paying little or nothing. Learners from other countries would pay the full cost of their place, plus a little more. The aim is that no young person from the valley is turned away because of money.</p>    
-  </div>
-</section>
-
 <section id="pathway">
   <div class="wrap narrow">
     <h2>The Nature-based pathway</h2>
@@ -292,6 +316,30 @@
       <li><span class="step">Work.</span> Field ranger, then officer. Farm worker, then supervisor, then manager.</li>
     </ol>
     <p class="muted" style="margin-top:28px">Adults already working in restoration or on farms could get credit for what they know, and join part of the way up the pathway.</p>
+  </div>
+</section>
+
+<section id="living">
+  <div class="wrap">
+    <h2>Living and learning</h2>
+    <p>Learners at the Restoration Institute would live here while they study. That would include young people from Genadendal and Greyton as well as those who come from further away.</p>    
+    <p>Living in the valley is part of the learning. You can't learn about a river system in a classroom. You learn it by walking it at first light, watching it rise after rain, and seeing what has changed when you come back a week later. Fire, water, plants and soil all work according to their own schedule. A learner who lives here sees the whole of that time: the seasons, the weather, and the slow recovery of a cleared landscape.</p>    
+    <p>Living together matters too. Learners from the valley and from outside would share meals, work and evenings. Valley learners would bring their knowledge of the place and its people. Visitors would bring other places and other ways of seeing. Each would learn from the other.</p>    
+    <p>The Institute would be paid for by sharing. Each family would contribute what it can towards running costs. For many valley families that would mean paying little or nothing. Learners from other countries would pay the full cost of their place, plus a little more. The aim is that no young person from the valley is turned away because of money.</p>    
+  </div>
+</section>
+
+
+<section id="now">
+  <div class="wrap narrow">
+    <h2>How far have we got?</h2>
+    <ul class="status">
+      <li>This is an idea proposed by the Ward 2 Development Forum. The next step is getting agreement from all the stakeholders in the valley.</li>
+      <li>No college, university, employer or government department has been formally asked to participate yet, although discussions have commenced.</li>
+      <li>Nothing has been costed or funded, and no site has been chosen yet.</li>
+      <li>The name is a working name, still to be discussed with the valley residents.</li>
+      <li>The fees, and how much international learners would need to pay to cover the valley's places, have not yet been worked out.</li>
+    </ul>
   </div>
 </section>
 
@@ -444,17 +492,10 @@
   </div>
 </section>
   
-<section id="now">
+
+<section id="have-your-say">
   <div class="wrap narrow">
-    <h2>How far have we got?</h2>
-    <ul class="status">
-      <li>This is an idea proposed by the Ward 2 Development Forum. The next step is getting agreement from all the stakeholders in the valley.</li>
-      <li>No college, university, employer or government department has been formally asked to participate yet, although discussions have commenced.</li>
-      <li>Nothing has been costed or funded, and no site has been chosen yet.</li>
-      <li>The name is a working name, still to be discussed with the valley residents.</li>
-      <li>The fees, and how much international learners would need to pay to cover the valley's places, have not yet been worked out.</li>
-    </ul>
-    <h3 style="margin-top:36px">Have your say</h3>
+    <h2>Have your say</h2>
     <p><strong>Come to the talk: What Comes After School?</strong></p>
     <p>Tuesday 26 January 2027, 18:00 to 19:30<br />
        Schiefer Hall, Genadendal<br />
@@ -467,11 +508,11 @@
       <li>In which language does your child learn best?</li>
       <li>If you live outside the valley, would you send your child here? What would you need to know first?</li>
     </ol>
-    <p>Email hello@michaelhaupt.com or WhatsApp 061 097 2345. Write in English or Afrikaans. Voice notes are welcome.</p>
+    <p>Email <a href="mailto:hello@michaelhaupt.com">hello@michaelhaupt.com</a> or WhatsApp <a href="https://wa.link/oukixd">061 097 2345</a>. Write in English or Afrikaans. Voice notes are welcome.</p>
     <a class="cta" href="https://df.valleyofgrace.co.za/concepts/sos-nature-based-learning">The School Idea</a>
     <a class="cta ghost" href="https://df.valleyofgrace.co.za/concepts/nbs-curriculum/after-school">About Nature-based Learning</a>
     <a class="cta" href="https://df.valleyofgrace.co.za/concepts/nbs-curriculum/">The Curriculum Research</a>
-    <a class="cta ghost" https://df.valleyofgrace.co.za/case-studies/bonnievale-418">How Bonnivale Did It</a>
+    <a class="cta ghost" href="https://df.valleyofgrace.co.za/case-studies/bonnievale-418">How Bonnievale Did It</a>
 
   </div>
 </section>
@@ -482,6 +523,16 @@
     <p>Pictures marked "AI-generated image" were made with Midjourney, an AI image tool. They are not designs, plans or photographs of any real place. Pictures marked "Real Photo" accurately show what the valley is today.</p>
   </div>
 </footer>
+
+<script>
+  // Keep the menu and section links clear of the notice bar, whatever its height.
+  (function () {
+    var bar = document.querySelector(".notice");
+    function set() { document.documentElement.style.setProperty("--notice-h", bar.offsetHeight + "px"); }
+    set();
+    window.addEventListener("resize", set);
+  })();
+</script>
 
 </body>
 </html>
